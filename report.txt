@@ -1,0 +1,3 @@
+Name: mudit | Average: 71 | Grade: B
+Name: rahul | Average: 47 | Grade: E
+Name: rahul | Average: 58 | Grade: D
